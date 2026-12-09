@@ -1,0 +1,5 @@
+1. create table pruebas (
+2. 	carga init,
+3.	    clase char
+4.	)
+5.	LOCATION "a3://bucketismathena"
